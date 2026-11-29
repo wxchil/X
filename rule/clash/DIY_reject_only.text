@@ -122,6 +122,9 @@ DOMAIN-SUFFIX,ugdtimg.com
 DOMAIN-SUFFIX,getui.com
 DOMAIN-SUFFIX,getui.net
 
+# Antigravity 后台上传数据
+DOMAIN,play.googleapis.com
+
 # 国内知名追踪分析平台 (秒针、诸葛IO、GrowingIO)
 DOMAIN-SUFFIX,giocdn.com
 DOMAIN-SUFFIX,growingio.com
