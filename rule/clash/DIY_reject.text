@@ -357,6 +357,8 @@ DOMAIN-SUFFIX,good73.net
 DOMAIN-SUFFIX,asnet.pw
 DOMAIN-SUFFIX,jfdddy.net
 DOMAIN-SUFFIX,ocsp.digicert.com
+DOMAIN-SUFFIX,forcefulbeginning.com
+DOMAIN,counter.yadro.ru
 
 # YouTube 广告与遥测拦截
 #DOMAIN-REGEX,r\d+---sn-4g5[a-zA-Z0-9]*\.googlevideo\.com
