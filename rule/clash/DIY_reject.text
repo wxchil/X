@@ -361,6 +361,7 @@ DOMAIN-SUFFIX,forcefulbeginning.com
 DOMAIN,counter.yadro.ru
 DOMAIN-WILDCARD,dcard*.zendesk.com
 DOMAIN-SUFFIX,tabobao.com
+DOMAIN,gum.criteo.com
 
 # YouTube 广告与遥测拦截
 #DOMAIN-REGEX,r\d+---sn-4g5[a-zA-Z0-9]*\.googlevideo\.com
