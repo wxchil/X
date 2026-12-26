@@ -5,6 +5,10 @@ DOMAIN-WILDCARD,*swscan*apple*com
 DOMAIN-WILDCARD,*swcdn*apple*com
 DOMAIN-WILDCARD,*gdmf*apple*com
 DOMAIN-WILDCARD,*mesu*apple*com
-DOMAIN-WILDCARD,*updates*cdn*apple*com
-# 测试该域名取消屏蔽后,是否影响屏蔽升级
+# 将 DOMAIN-WILDCARD,*updates*cdn*apple*com 替换为精准条目（避免误匹配 .download.ks-cdn.com）
+#DOMAIN-WILDCARD,*updates*cdn*apple*com
+DOMAIN,updates.cdn-apple.com
+DOMAIN,updates-http.cdn-apple.com
+DOMAIN,appldnld.apple.com
+# xp.apple.com 为商店/实验配置接口，不参与系统 OTA 升级，取消屏蔽避免拖慢 App Store
 #DOMAIN-WILDCARD,*xp*apple*com
